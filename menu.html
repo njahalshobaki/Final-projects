@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم الزيتونة | قائمة الطعام</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">🫒 الزيتونة</a>
+    <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html" class="active">قائمة الطعام</a>
+      <a href="reservation.html">احجز طاولة</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>قائمة الطعام</h1>
+      <p>كل الأسعار بالشيكل وتشمل الخبز الطازج والمخللات.</p>
+    </section>
+
+    <section class="section">
+      <!-- أزرار الفلترة: الجافاسكربت يُخفي الأطباق حسب data-category -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="main">أطباق رئيسية</button>
+        <button class="filter-btn" data-filter="starter">مقبلات</button>
+        <button class="filter-btn" data-filter="dessert">حلويات</button>
+        <button class="filter-btn" data-filter="drink">مشروبات</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="dish-card" data-category="main">
+          <div class="dish-img bg-1">🍛</div>
+          <div class="dish-body">
+            <h2>مقلوبة دجاج</h2>
+            <p>أرز وباذنجان مقلي وزهرة ودجاج متبّل، تُقلب أمامك.</p>
+            <span class="price">45 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="main">
+          <div class="dish-img bg-2">🍗</div>
+          <div class="dish-body">
+            <h2>مسخّن</h2>
+            <p>خبز طابون بالبصل والسماق وزيت الزيتون مع نصف دجاجة.</p>
+            <span class="price">50 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="main">
+          <div class="dish-img bg-3">🥘</div>
+          <div class="dish-body">
+            <h2>سماقية غزاوية</h2>
+            <p>لحم وسلق وسماق وطحينة، طبق غزة الأشهر.</p>
+            <span class="price">55 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="main">
+          <div class="dish-img bg-4">🐟</div>
+          <div class="dish-body">
+            <h2>صيّادية سمك</h2>
+            <p>سمك طازج على أرز بالبصل المكرمل والكمون.</p>
+            <span class="price">60 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="starter">
+          <div class="dish-img bg-5">🥗</div>
+          <div class="dish-body">
+            <h2>سلطة دقّة</h2>
+            <p>بندورة وفلفل حار وشبت وزيت زيتون، مدقوقة في الزبدية.</p>
+            <span class="price">12 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="starter">
+          <div class="dish-img bg-6">🧆</div>
+          <div class="dish-body">
+            <h2>فلافل وحمص</h2>
+            <p>صحن حمص بالطحينة مع ست حبات فلافل ساخنة.</p>
+            <span class="price">15 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="starter">
+          <div class="dish-img bg-1">🍆</div>
+          <div class="dish-body">
+            <h2>بابا غنوج</h2>
+            <p>باذنجان مشوي على الفحم بالطحينة والرمان.</p>
+            <span class="price">14 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="dessert">
+          <div class="dish-img bg-2">🍰</div>
+          <div class="dish-body">
+            <h2>كنافة نابلسية</h2>
+            <p>جبنة نابلسية وعجينة ناعمة وقطر، تخرج من الفرن كل ساعة.</p>
+            <span class="price">20 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="dessert">
+          <div class="dish-img bg-3">🍮</div>
+          <div class="dish-body">
+            <h2>مهلبية بالفستق</h2>
+            <p>حليب وماء ورد وفستق حلبي مطحون.</p>
+            <span class="price">12 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="drink">
+          <div class="dish-img bg-4">🍋</div>
+          <div class="dish-body">
+            <h2>ليمون بالنعناع</h2>
+            <p>ليمون طازج مع نعناع وثلج مجروش.</p>
+            <span class="price">10 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="drink">
+          <div class="dish-img bg-5">☕</div>
+          <div class="dish-body">
+            <h2>قهوة عربية</h2>
+            <p>بالهيل، تُقدّم في دلّة مع تمر.</p>
+            <span class="price">8 ₪</span>
+          </div>
+        </article>
+
+        <article class="dish-card" data-category="drink">
+          <div class="dish-img bg-6">🍵</div>
+          <div class="dish-body">
+            <h2>شاي بالمرمية</h2>
+            <p>إبريق شاي بأوراق المرمية من الجبل.</p>
+            <span class="price">7 ₪</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>🫒 الزيتونة</h4>
+        <p>مطبخ فلسطيني أصيل.</p>
+      </div>
+      <div>
+        <h4>ساعات العمل</h4>
+        <p>يوميًا 12:00 ظهرًا – 11:00 مساءً</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <p><a href="menu.html">القائمة</a> · <a href="reservation.html">الحجز</a> · <a href="contact.html">تواصل</a></p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 مطعم الزيتونة — مشروع مساق تطوير الويب 1</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

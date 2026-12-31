@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم الزيتونة | الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">🫒 الزيتونة</a>
+    <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="menu.html">قائمة الطعام</a>
+      <a href="reservation.html">احجز طاولة</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- القسم الرئيسي (Hero) -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">مطبخ فلسطيني أصيل منذ 1998</p>
+        <h1>طعمُ البيت… على طاولتنا</h1>
+        <p>مقلوبة تُقلب أمامك، ومسخّن بزيت الزيتون البكر، وكنافة تخرج ساخنة من الفرن كل ساعة.</p>
+        <div class="hero-actions">
+          <a href="reservation.html" class="btn btn-primary">احجز طاولتك</a>
+          <a href="menu.html" class="btn btn-outline">تصفّح القائمة</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- مميزاتنا -->
+    <section class="section">
+      <h2 class="section-title">لماذا الزيتونة؟</h2>
+      <div class="features-grid">
+        <article class="feature-card">
+          <span class="feature-icon">🌿</span>
+          <h3>مكوّنات طازجة</h3>
+          <p>خضارنا من مزارع محلية كل صباح، وزيت الزيتون من معاصر الشمال.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">👩‍🍳</span>
+          <h3>وصفات العائلة</h3>
+          <p>أطباق ورثناها عن الجدّات، نطبخها بالطريقة نفسها دون اختصار.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">🏡</span>
+          <h3>جلسات عائلية</h3>
+          <p>قاعة هادئة للعائلات وجلسة خارجية تحت العريشة.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- من نحن -->
+    <section class="section about">
+      <div class="about-grid">
+        <div class="about-image" aria-hidden="true">🍲</div>
+        <div class="about-text">
+          <h2>حكايتنا</h2>
+          <p>بدأت الزيتونة مطبخًا صغيرًا لأم محمد تطبخ فيه لجيرانها يوم الجمعة. اليوم صار المطبخ مطعمًا يتسع لمئة ضيف، وبقيت الوصفات كما هي.</p>
+          <p>نؤمن أن الأكل الطيب لا يحتاج إلى تعقيد: مكوّنات جيدة، ووقت كافٍ على النار، وقلب يحب ما يفعل.</p>
+          <ul class="stats">
+            <li><strong>25+</strong><span>سنة خبرة</span></li>
+            <li><strong>40</strong><span>طبقًا</span></li>
+            <li><strong>4.9★</strong><span>تقييم الزبائن</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- آراء الزبائن: Slider بالجافاسكربت -->
+    <section class="section testimonials">
+      <h2 class="section-title">ماذا يقول ضيوفنا</h2>
+      <div class="slider">
+        <div class="slides">
+          <blockquote class="slide active">
+            <p>«أطيب مقلوبة أكلتها خارج بيت أمي. الخدمة سريعة والمكان نظيف.»</p>
+            <cite>— أحمد، غزة</cite>
+          </blockquote>
+          <blockquote class="slide">
+            <p>«احتفلنا بعيد ميلاد ابنتي هنا، وكانوا متعاونين جدًا في التحضير.»</p>
+            <cite>— سارة، خان يونس</cite>
+          </blockquote>
+          <blockquote class="slide">
+            <p>«الكنافة تستحق المشوار وحدها. سأعود حتمًا.»</p>
+            <cite>— محمود، دير البلح</cite>
+          </blockquote>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" data-dir="prev" aria-label="السابق">→</button>
+          <div class="dots"></div>
+          <button class="slider-btn" data-dir="next" aria-label="التالي">←</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>🫒 الزيتونة</h4>
+        <p>مطبخ فلسطيني أصيل.</p>
+      </div>
+      <div>
+        <h4>ساعات العمل</h4>
+        <p>يوميًا 12:00 ظهرًا – 11:00 مساءً</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <p><a href="menu.html">القائمة</a> · <a href="reservation.html">الحجز</a> · <a href="contact.html">تواصل</a></p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 مطعم الزيتونة — مشروع مساق تطوير الويب 1</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
